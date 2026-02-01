@@ -24,7 +24,7 @@ export const aboutText = {
 
 export const aboutDetails = [
   { label: "Education", value: "M.Sc. Computer Science, PUCP" },
-  { label: "Exchange", value: "University of Warsaw — Fall 2026" },
+  { label: "Exchange", value: "Still" },
   { label: "Work", value: "Software Developer, BBVA Peru" },
   { label: "Research", value: "TU Braunschweig Collaboration" },
 ];

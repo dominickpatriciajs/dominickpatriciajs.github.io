@@ -8,10 +8,10 @@ export const siteConfig = {
   location: "Lima, Peru",
   availability: "Open to remote opportunities & international collaborations",
   links: {
-    email: "your@email.com",
-    linkedin: "https://linkedin.com/in/your-linkedin",
-    github: "https://github.com/your-github",
-    scholar: "https://scholar.google.com/your-profile",
+    email: "patricia.alvarez@pucp.edu.com",
+    linkedin: "https://www.linkedin.com/in/dominick-patricia-alvarez-rojas-4973bb193/",
+    github: "https://github.com/dominickpatriciajs",
+    scholar: "https://orcid.org/0009-0008-5567-2185",
   },
 };
 
@@ -24,7 +24,7 @@ export const aboutText = {
 
 export const aboutDetails = [
   { label: "Education", value: "M.Sc. Computer Science, PUCP" },
-  { label: "Exchange", value: "Still" },
+  { label: "Exchange", value: "University of Warsaw - Poland" },
   { label: "Work", value: "Software Developer, BBVA Peru" },
   { label: "Research", value: "TU Braunschweig Collaboration" },
 ];
@@ -66,21 +66,21 @@ export const publication = {
 
 export const devProjects = [
   {
-    title: "Project Name 1",
+    title: "Project Soon",
     description:
-      "Brief description. Reduced load time by 40% and improved user engagement by 25% through SSR optimization.",
+      "Coming a novel project implemented soon!",
     tags: ["Next.js", "Tailwind CSS", "PostgreSQL"],
     link: "#",
     icon: "🚀",
   },
-  {
+  /*{
     title: "Project Name 2",
     description:
       "Brief description. Handled 10K+ daily active users with 99.9% uptime and sub-200ms response times.",
     tags: ["React", "TypeScript", "MongoDB"],
     link: "#",
     icon: "⚡",
-  },
+  },*/
 ];
 
 export const experience = [
@@ -96,7 +96,7 @@ export const experience = [
     company: "TU Braunschweig",
     period: "Collaboration",
     description:
-      "International research on precision agriculture. Processed 500+ multispectral UAV images and developed automated pipelines reducing preprocessing time by 60%.",
+      "International research collaboration with TU Braunschweig (Germany) on precision agriculture. Developed a semi-supervised Spatial Transformer Network framework for aligning multitemporal multispectral UAV images of quinoa crops using 30 real field images. Designed synthetic dataset generation, multi-component loss functions, and benchmarked against classical methods (SIFT, ORB, RANSAC), achieving IoU of 0.80+. Accepted and presented as oral presentation at IEEE IGARSS 2026.",
   },
 ];
 
@@ -121,7 +121,7 @@ export const contactLinks = [
   },
   {
     icon: "📄",
-    label: "Google Scholar",
+    label: "Orcid",
     value: "Publications",
     href: "#",
   },

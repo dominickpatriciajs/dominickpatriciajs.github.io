@@ -104,26 +104,26 @@ export const contactLinks = [
   {
     icon: "📧",
     label: "Email",
-    value: "your@email.com",
+    value: "patricia.alvarez@pucp.edu.com",
     href: "mailto:your@email.com",
   },
   {
     icon: "💼",
     label: "LinkedIn",
-    value: "/in/your-linkedin",
-    href: "https://linkedin.com/in/your-linkedin",
+    value: "dominick-patricia-alvarez-rojas-4973bb193",
+    href: "https://www.linkedin.com/in/dominick-patricia-alvarez-rojas-4973bb193/",
   },
   {
     icon: "🐙",
     label: "GitHub",
-    value: "@your-github",
-    href: "https://github.com/your-github",
+    value: "@dominickpatriciajs",
+    href: "https://github.com/dominickpatriciajs",
   },
   {
     icon: "📄",
     label: "Orcid",
     value: "Publications",
-    href: "#",
+    href: "https://orcid.org/0009-0008-5567-2185",
   },
 ];
 
